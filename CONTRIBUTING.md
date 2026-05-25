@@ -1,137 +1,74 @@
-# Contributing to ZecHub
-
-> ZecHub helps people learn about Zcash
-
-If you're reading this page, we're really excited that you're considering contributing! Any contribution you make will be reflected on [zechub.xyz](https://www.zechub.xyz/) and other ZecHub social media :sparkles:
-
-<!-- TODO: We need to have a CoC -->
-<!-- Read our [Code of Conduct](/CODE_OF_CONDUCT.md) to keep our community approachable and respectable. -->
-
-## New contributors
-
-To get an overview of ZecHub, read the [README](/README.md).
-
-## Getting started
-
-ZecHub uses GitHub to manage community contribution. If you're new to GitHub, don't worry! We're going to break down how you can get involved as a community contributor to ZecHub. We pay out tips in ZEC for accepted contribution.
-
-In this guide you will get an overview of the contribution workflow from opening an issue, creating a pull request (PR), reviewing, and merging the PR.
-
-Use the table of contents icon ![table of contents icon dark theme](/assets/icons/contents-dark.png) ![table of contents icon light theme](/assets/icons/contents-light.png) on the top left corner of this document to get to a specific section of this guide quickly.
-
-## Join the conversation
-
-First, join the conversation in the [Zcash Global discord](https://discord.gg/zcash). There's a ZecHub section where we chat about all things ZecHub :smile:
-
-<small> Don’t forget to add the ZecHub role in <a href="https://discord.com/channels/978714252934258779/983468150861484093">#lang-menu channel</a>! </small>
-
-## Style guides
-
-Any contribution to ZecHub should follow the [ZecHub style guides](/styles/guide.md). This includes wikis, docs and social media contents.
-
-## Ways you can contribute
-
-ZecHub is a community-driven project that aims to provide support and resources for Zcash users and developers. There are many ways to get involved with ZecHub, including writing for our weekly newsletter, contributing to our knowledge base, or helping out with development projects.
-
-These are the types of contribution that ZecHub currently accepts:
-
-### Zcash tutorials (video) - up to 1.5 ZEC per tutorial
-
-Create and share tutorials on Zcash apps and get rewarded. Example tutorial [here](https://www.youtube.com/watch?v=Mgm_nK3gr7U&list=PL6_epn0lASLGc_YALzxbMH0-dNyhFufus&index=7). Submit PR to zechub/tutorials or send video to #video-content channel in Discord. If video meets our criteria, we’ll post it and tip you :smile:
-
-### ZecHub Wiki - up to 1 ZEC per new page published
-
-Our wiki-docs page provides Zcash education materials in an easy and digestible format. Zcash is a very advanced technology with a vibrant community, so there's still more documentation we need to build. Our goal is to build documentation on:
-
-- Zcash and its related technologies
-- ZEC (Zcash currency) use cases
-- New user guides
-- Zcash community and ecosystem
-
-These are pretty broad areas, so there's a lot to work from. If you want some inspiration, check out our current [wiki-docs site](https://wiki.zechub.xyz/) and see what's missing. Once you determine what you want to write, [start to make your changes](#make-changes) and learn how to submit a PR to the ZecHub repo. All of our docs are created and maintained in this repo. Use the [docs template](https://github.com/ZecHub/zechub/blob/main/template.md) and follow the [ZecHub style](#style-guides) when writing a wiki page.
-
-After you submit a PR, please message @dismad or @tokidoki in the #zecwiki section of the discord, and they will review your PR and merge if it is ready to be added to the site. If merged, they will add the doc to the ZecHub website. If the doc is not ready, they will suggest edits for you in the PR.
-
-[Here](https://youtu.be/r0hC_-VNdd8) is an example tutorial of adding a translated wiki page.
-
-### ZecHub Wiki - 0.15 ZEC per accepted translated wiki page
-
-ZecHub's goal is to provide an open-source education hub that anyone in the Zcash community can contribute to. One of the hub's biggest successes is seeing community members translate ZecHub materials into their local language.
-
-Note* ZecHub Global page translation rate limit is 10 pages per week.
-
-### ZecHub Wiki - 0.1 ZEC per accepted edit to docs
-
-Sometimes our information in the docs isn't spot on. That's okay. That's why we open-source them! If you find something that needs a change in a wiki-doc, please go to the footer of the doc (which links to its Github page) and suggest a change via a PR.
-
-### ZecHub Wiki - 0.05 ZEC per broken link fixed
-
-If you find that a link is broken, or something important is mispelled, please go to the footer of the doc (which links to its Github page) and suggest the change via a PR.
-
-### Newsletter - 0.5 ZEC per edition
-
-We produce the ecosystem's weekly newsletter. This is a super low lift / easy way to get involved! The newsletter goes out every Friday or Saturday. If you want to write a newsletter, message @squirrel or @tokidoki in the #zecweekly section of the Discord to let them know.
-
-After you do that, you can go to the [newsletter section of this repository](/newsletter/newsletterbasics.md) and submit a pull request to create a new edition of the newsletter. Please follow the format used in this [template](/newsletter/newslettertemplate.md).
-
-After you do this @squirrel or @tokidoki (in Discord) will see that your new edition of the newsletter available, and they'll review and then merge it to the repository. After it's been merged, they'll take the content and post it via Substack.
-
-### Translating Newsletter - 0.2 ZEC per translation
-
-We'd love for you to contribute the next edition of the ZecWeekly newsletter, or translate the content into other languages! We currently have editions in Spanish, Portuguese and Russian. The translated versions are posted on their socials, and we do our best to amplify them via the ZecHub social.
-
-If you want to translate the newsletter into your local language, we send tips for that too. Let us know what channel you would share it from and the language you would publish the newsletter in, so we can coordinate its release.
-
-### Podcast - 2.5 ZEC per episode posted on ZecHub socials
-
-ZecHub made videos before, like a [news show](https://www.youtube.com/watch?v=frTzwCWRNLs&t=434s). They stopped for now, but you can help. Do you have an idea for a news show, podcast, Twitter talk, or other video/audio thing? Tell us in Discord #video-content and we’ll talk :smile:
-
-Rewards for this type of content are a bit larger, so a proposal would need to be submitted to ZecHub's DAO before approving the spend. That process usually takes a week.
-
-### Creative social media posts
-
-We want new engaging content for our social media. You can get up to .75 ZEC for short videos, GIFs, memes or other creative posts. Follow the [ZecHub style](#style-guides) when creating a social media post.
-
-You can also design thumbnails for our newsletter and podcast. If you have design talent, message us in #design on Discord.
-
-### Other ideas? Let us know!
-
-Have another suggestion? Tell us in #general on Discord. We can discuss it and see if ZecHub's DAO will support it.
-
-## Issues
-
-### Create a new issue
-
-If you spot a problem with ZecHub contents, [search if an issue already exists](https://github.com/ZecHub/zechub/issues). If a related issue doesn't exist, you can open a new issue using a relevant [issue form](https://github.com/zechub/zechub/issues/new/choose).
-
-### Solve an issue
-
-Scan through our [existing issues](https://github.com/zechub/zechub/issues) to find one that interests you. You can narrow down the search using `labels` as filters. As a general rule, we don’t assign issues to anyone. If you find an issue to work on, you are welcome to open a PR with a fix.
-
-## Make Changes
-
-1. Fork the repository.
-
-- Using GitHub Desktop:
-
-  - [Getting started with GitHub Desktop](https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/getting-started-with-github-desktop) will guide you through setting up Desktop.
-  - Once Desktop is set up, you can use it to [fork the repo](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/cloning-and-forking-repositories-from-github-desktop)!
-
-- Using the command line:
-  - [Fork the repo](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo#fork-an-example-repository) so that you can make your changes without affecting the original project until you're ready to merge them.
-
-2. Create a working branch and start with your changes!
-
-### Commit your update
-
-Commit the changes once you are happy with them. Don't forget to self-review to speed up the review process :zap:
-
-## Pull Request
-
-When you're finished with the changes, [create a pull request](https://github.com/ZecHub/zechub/pulls), also known as a PR. Include your unified address (UA) in the PR so we can send you a tip!
-
-### To Finish
-
-Please do not hesitate to get started contributing to one of the industry's most respected protocols. This is a great way to get involved with Zcash. If you have any questions about contributing, please let us know on [Discord](#join-the-conversation).
-
-Thanks!
+# Zcash Ecosystem Digest | May 30th, 2026
+
+Curated by [Iliya](https://github.com/iliyatamarkin)
+
+## Zcash Ecosystem Weekly Updates
+
+### Shielded Labs, Electric Coin Company, Zcash Foundation Updates
+
+- [ZF Engineering Update — May 4th – May 17th, 2026](https://forum.zcashcommunity.com/t/zf-engineering-update-may-4th-may-17th-2026/55749) - The Zcash Foundation published its latest engineering update covering Zebra, librustzcash, Zallet, and ongoing protocol work between May 4 and May 17.
+- [No Arborist Call This Week - Next Call May 28th](https://forum.zcashcommunity.com/t/no-arborist-call-this-week-next-call-may-28th/55659) - The May 14 Arborist Call was canceled and the call resumed on May 28 at 15:00 UTC.
+- [There Is No Orchard Backdoor — Zcash Office Hours Special Edition](https://forum.zcashcommunity.com/t/there-is-no-orchard-backdoor-zcash-office-hours-special-edition/55751) - Electric Coin Company and Zcash Foundation hosted a May 26 Office Hours special addressing recent claims about Orchard, with Portuguese translation by Zcash Brazil.
+- [Zcash Z3 updates, formerly Zcashd Deprecation](https://forum.zcashcommunity.com/t/zcash-z3-updates-formerly-zcashd-deprecation/48965) - The long-running Z3 thread continues to collect updates on the Zcashd deprecation path and related ecosystem work.
+- [Zebrad stalling](https://forum.zcashcommunity.com/t/zebrad-stalling/55819) - Community members are discussing a recent zebrad stalling issue and troubleshooting node behavior.
+- [Pacu joins ZODL](https://forum.zcashcommunity.com/t/pacu-joins-zodl/55782) - Pacu shared an update about joining ZODL, adding more protocol and developer relations experience to the Zcash Open Development Lab.
+- [ZODL Summit: July 8-10 in Prague](https://forum.zcashcommunity.com/t/zodl-summit-july-8-10-in-prague-czech-republic/55716) - ZODL announced plans for a July summit in Prague focused on Zcash protocol and ecosystem coordination.
+- [Retroactive Grant Application: ZODL Q1 2026 Core Protocol Development](https://forum.zcashcommunity.com/t/retroactive-grant-application-zodl-q1-2026-core-protocol-development/55700) - ZODL submitted a retroactive grant request for Q1 work on core protocol development, librustzcash, Zallet, SDKs, ZIPs, and the Sprout vulnerability response.
+- [Why I Support ZSAs](https://forum.zcashcommunity.com/t/why-i-support-zsas/54399) - The community discussion around Zcash Shielded Assets continues, with comments on privacy, adoption, and protocol priorities.
+- [Zcash to roll out quantum-recoverable wallets within a month](https://www.coindesk.com/tech/2026/05/08/zcash-to-roll-out-quantum-recoverable-wallets-within-a-month-go-quantum-proof-by-2027) - CoinDesk reported on Zcash's post-quantum roadmap and plans for quantum-recoverable wallets.
+
+---
+
+### Zcash Community Grants
+
+- [Zcash Community Grants nominations are open for the June election](https://forum.zcashcommunity.com/t/zcash-community-grants-zcg-nominations-now-open-for-june-election/55720) - Nominations opened for two ZCG committee seats that will reach the end of their terms in June.
+- [Coinholder-Directed Retroactive Grants Program Q2 2026 review period](https://forum.zcashcommunity.com/t/coinholder-directed-retroactive-grants-program-q2-2026-30-day-review-period-now-open/55701) - The 30-day review period opened for Q2 2026 retroactive grant submissions, ending June 17 at 20:00 UTC.
+- [ZCG Security and Vulnerability Disclosure Initiative](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) - ZCG is discussing a security and vulnerability disclosure initiative for the Zcash ecosystem.
+- [Zcash Community Grants Meeting Minutes 5/11/2026](https://forum.zcashcommunity.com/t/zcash-community-grants-meeting-minutes-5-11-2026/55677) - The latest ZCG minutes summarize open proposals, approved items, declined items, and committee reasoning.
+- [Formal Verification of Zcash's Halo 2 Proof System and Orchard Protocol in Lean 4](https://forum.zcashcommunity.com/t/grant-application-formal-verification-of-zcashs-halo-2-proof-system-and-orchard-protocol-in-lean-4/55069) - This proposal remains open and seeks to formally verify parts of Halo 2 and Orchard in Lean 4.
+- [Feature Branch Testnet and Compatible Developer Tooling](https://forum.zcashcommunity.com/t/feature-branch-testnet-and-compatible-developer-tooling/55156) - This proposal remains open and would create a dedicated testnet for NU7-deferred features and related tooling.
+- [BTCPayServer Multi-Account and 0conf Mempool Notifications](https://forum.zcashcommunity.com/t/btcpayserver-multi-account-and-0conf-mempool-notifications/55316) - ZCG approved work to improve the Zcash BTCPayServer plugin with multi-account support and zero-confirmation mempool notifications.
+- [Grassroots Marketing Team at DWeb Camp](https://forum.zcashcommunity.com/t/grant-application-grassroots-marketing-team-at-dweb-camp/55472) - ZCG approved a grassroots outreach team for DWeb Camp 2026 in Berlin.
+- [Using Zcash in an internet freedom crowdfunding campaign](https://forum.zcashcommunity.com/t/grant-proposal-using-zcash-in-an-internet-freedom-crowdfunding-campaign/55538) - ZCG approved support for a crowdfunding campaign connected to internet freedom work.
+- [Hito Hardware Wallet: Zcash Cold Signing for Orchard](https://forum.zcashcommunity.com/t/grant-application-hito-hardware-wallet-zcash-cold-signing-orchard/55539) - ZCG approved the Hito hardware wallet proposal for Zcash Orchard cold signing.
+- [Cypherpunk Policy Dinner ZCG Anchor Sponsorship](https://forum.zcashcommunity.com/t/cypherpunk-policy-dinner-cpd-zcg-anchor-sponsorship/55592) - This proposal remains open and discusses a Zcash-branded privacy policy event in Washington, DC.
+- [Rore: High-Performance Rust UI Engine for Zcash Desktop Clients](https://forum.zcashcommunity.com/t/rore-high-performance-rust-ui-engine-for-zcash-desktop-clients/55634) - This open proposal explores a Rust-native UI engine for Zcash desktop clients.
+- [WalletConnect v2 Integration with BazaarSwap as Flagship dApp](https://forum.zcashcommunity.com/t/building-zcashs-web3-gateway-walletconnect-v2-integration-with-bazaarswap-as-flagship-dapp/55637) - This proposal remains open and discusses WalletConnect-style wallet-to-dApp connectivity for Zcash.
+- [Grant Application: Zcash MCP Server for AI Agent Integration](https://forum.zcashcommunity.com/t/grant-application-zcash-mcp-server-for-ai-agent-integration/55756) - A new grant application proposes an MCP server to let AI agents interact with Zcash-related data and workflows.
+- [Grant Application: Zcash Privacy Capsule](https://forum.zcashcommunity.com/t/grant-application-zcash-privacy-capsule/55801) - A new grant application proposes a privacy-focused Zcash education or onboarding capsule.
+- [Retroactive Grant Application: ZAP1 Attestation Protocol and Verification Tooling](https://forum.zcashcommunity.com/t/retroactive-grant-application-zap1-attestation-protocol-and-verification-tooling/55664) - This retroactive grant application covers work on ZAP1 attestation and verification tooling.
+- [Grant Application: Zcash CIS Educational Media Initiative 2026 (3 month)](https://forum.zcashcommunity.com/t/grant-application-zcash-cis-educational-media-initiative-2026-3-month/55718) - A new application proposes a 3-month Russian-language Zcash educational content program targeting CIS audiences.
+
+---
+
+### Community Projects
+
+- [Zkool - The successor to YWallet](https://forum.zcashcommunity.com/t/zkool-the-successor-to-ywallet/51139) - Zkool discussion remains active as the successor path for YWallet continues to develop.
+- [Zcash Name Service](https://forum.zcashcommunity.com/t/grant-proposal-zcash-name-service/55737) - The community is discussing a proposed Zcash Name Service.
+- [ZECMAP: A global map for businesses that accept Zcash](https://forum.zcashcommunity.com/t/zecmap-a-global-map-for-businesses-that-accept-zcash/55686) - ZECMAP aims to make Zcash-accepting businesses easier to discover, with a parallel [feedback thread](https://forum.zcashcommunity.com/t/seeking-ideas-and-feedback-for-zec-map/55505) collecting community input on merchant discovery.
+- [Zcash India 2026](https://forum.zcashcommunity.com/t/zcash-india-2026/54762) - The Zcash India thread continues to collect updates and community feedback.
+- [Zcash Nigeria 2026](https://forum.zcashcommunity.com/t/zcash-nigeria-2026/53654) - Zcash Nigeria shared April activity updates covering education, contributor work, regional language inclusion, and community growth.
+- [Zcash Brazil | 2026](https://forum.zcashcommunity.com/t/zcash-brazil-2026/53702) - Zcash Brazil's 2026 thread continues to publish monthly milestone updates spanning education, content, partnerships, and regional events.
+- [Zcast, the Zcash podcast in Spanish - A new phase](https://forum.zcashcommunity.com/t/zcast-the-zcash-podcast-in-spanish-a-new-phase/54291) - Zcast entered its third anniversary phase with deeper coordination with Zcash en Español and a refreshed editorial direction.
+- [Zcash Gold Sponsorship Kenya @ KBCC 2026 Activation & Privacy Workshop](https://forum.zcashcommunity.com/t/zcash-gold-sponsorship-kenya-kbcc-2026-activation-privacy-workshop/55520) - Zcash East Africa is preparing a Kenya Blockchain & Crypto Conference activation with a dedicated privacy workshop.
+- [Pesa Ya Siri: Making Zcash a Household Name in Tanzania](https://forum.zcashcommunity.com/t/pesa-ya-siri-making-zcash-a-household-name-in-tanzania/55558) - A Tanzania-focused proposal on making Zcash a familiar, everyday payment option in local markets.
+- [BLINK: Bluetooth-Powered Privacy-Preserving Payment Infrastructure for Emerging Markets](https://forum.zcashcommunity.com/t/grant-application-blink-bluetooth-powered-privacy-preserving-payment-infrastructure-for-emerging-markets/55662) - BLINK proposed Bluetooth-based ZEC payment flows for merchants and customers in emerging markets.
+- [Zcash Global Turkish 2026 Q1-2](https://forum.zcashcommunity.com/t/zcash-global-turkish-2026-q1-2/53945) - The Turkish community thread includes updates around RHEA and Zcash-focused DeFi work.
+- [Zcash Turkiye - Sustainability and the ZBase Vision](https://forum.zcashcommunity.com/t/zcash-turkiye-sustainability-and-the-zbase-vision/54498/8) - Zcash Turkiye shared sustainability and ZBase-related community updates.
+- [Zcash Ukraine Regional Community Initiative](https://forum.zcashcommunity.com/t/zcash-ukraine-regional-community-initiative/52330) - The Ukraine initiative focuses on Ukrainian-language education, regional community growth, wallet onboarding, and local events.
+- [Zcash Korea Ambassador Proposal](https://forum.zcashcommunity.com/t/zechub-dao-zcash-korea-ambassador-proposal-approved/50498) - Zcash Korea continues to maintain a regional community presence through KakaoTalk, Telegram, and X.
+- [Nothing More American](https://forum.zcashcommunity.com/t/nothing-more-american/55642) - Community members discussed a genzcash communication post and broader branding concerns.
+- [Zcash en Espanol X account suspended](https://forum.zcashcommunity.com/t/zcash-en-espanol-x-account-suspended/55685) - Zcash en Espanol reported an X account suspension and community members discussed recovery options.
+- [Berlin Blockchain Week and DWeb Camp 2026 by Zk Av Club](https://forum.zcashcommunity.com/t/berlin-blockchain-week-and-dweb-camp-2026-zk-av-club/55047) - ZK AV Club is preparing for Berlin Blockchain Week and DWeb Camp 2026.
+- [SAIHM - Zcash Shielded-Identity Adapter](https://forum.zcashcommunity.com/t/saihm-zcash-shielded-identity-adapter/55823) - A new forum post proposes a shielded-identity adapter connected to Zcash.
+- [ZecHub 2026](https://forum.zcashcommunity.com/t/zechub-2026/53686) - ZecHub's 2026 thread shows ongoing work on education, contributor pipelines, newsletters, videos, bounties, and community coordination.
+- [RHEA Roadmap 2026 - Zcash Chrome Extension Wallet](https://forum.zcashcommunity.com/t/rhea-roadmap-2026-zcash-chrome-extension-wallet/54415) - RHEA shared its roadmap for a Zcash Chrome extension wallet and chain-abstracted DeFi work.
+- [Inevitable: ZODL Update](https://forum.zcashcommunity.com/t/inevitable-zodl-update/55058) - ZODL shared a broader update covering AI-assisted development, ecosystem strategy, and upcoming infrastructure work.
+- [The Privacy Default: What Zcash's Shielded Adoption Record Reveals](https://www.thebrightminded.com/the-brights-angle/what-zcashs-shielded-adoption-record-reveals-about-financial-choice-privacy-default/) - Bright Minded analyzed Zcash shielded adoption, shielded supply growth, and privacy-default behavior.
+- [Zcash price news: why ZEC rocketed 30%](https://www.coindesk.com/markets/2026/05/06/zcash-bets-turn-into-second-largest-liquidations-behind-bitcoin-as-zec-rockets-30) - CoinDesk covered ZEC's May rally, rising shielded supply, and renewed privacy-market attention.
+
+---
+
+### Meme of the Week
+
+- [Community sentiment thread: ZEC is replacing BTC](https://www.reddit.com/r/zec/comments/1tiwvfu/zec_is_replacing_btc/) - A high-engagement community thread turned the recent ZEC rally into a meme-like conversation about privacy, Bitcoin comparisons, and shielding ZEC.
